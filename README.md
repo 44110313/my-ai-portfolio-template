@@ -52,6 +52,7 @@ household-energy-advisor/
    `streamlit run app.py`
 
 5. Open the local URL displayed in the terminal.
+6. Live Demo [Click here to use the Household Energy Usage Advisor] (https://household-energy-advisor-pappxmxf7zcu87px3ajvvkz.streamlit.app/)
 
 ## AI Integration
 The Groq API is used to analyze household energy usage patterns and generate practical energy-saving recommendations.
