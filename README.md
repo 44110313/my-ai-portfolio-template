@@ -2,7 +2,7 @@
 
 ## Project Overview
 The Household Energy Usage Advisor is an AI-powered application that helps users understand their household electricity consumption. It analyzes energy usage data, identifies usage patterns, estimates electricity bills, and provides practical energy-saving suggestions.
-
+Live Demo [Click here to use the Household Energy Usage Advisor] (https://household-energy-advisor-pappxmxf7zcu87px3ajvvkz.streamlit.app/)
 ## Features
 - Upload household energy usage data through a CSV file.
 - Validate and preview uploaded data.
