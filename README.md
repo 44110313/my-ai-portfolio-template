@@ -1,6 +1,6 @@
 # ✨ Generative AI Portfolio
 
-**Name:** Jenitta Ann Maria A  
+**Name:** Jenitta Ann Maria A 
 **Reg No:** 44110313
 **Course:** B.E. Computer Science and Engineering
 
@@ -53,9 +53,27 @@ An AI-powered application that analyses household electricity consumption, ident
 
 **Technologies:** Python, Streamlit, Pandas, Plotly, Groq API and Generative AI.
 
-**Live Demo:**[Household Energy Usage Advisor](https://my-ai-portfolio-template-5ekwgsqitcitythxgrpplt.streamlit.app/)
+**Live Demo:** [Household Energy Usage Advisor](https://my-ai-portfolio-template-5ekwgsqitcitythxgrpplt.streamlit.app/)
 
 [View Project Documentation](4-mini-project/README.md)
+
+
+## How to Run the Project
+
+1. Clone or download the repository.
+2. Install the required dependencies:
+
+   `pip install -r requirements.txt`
+
+3. Create a `.env` file and add your Groq API key:
+
+   `GROQ_API_KEY=your_groq_api_key_here`
+
+4. Run the application:
+
+   `streamlit run app.py`
+
+5. Open the local URL displayed in the terminal.
 
 ### 5. Reflection
 
@@ -66,4 +84,3 @@ A reflection on my experience learning Generative AI, the challenges encountered
 Through these activities, I gained practical exposure to using Generative AI for coding, debugging, content creation, data analysis, and application development.
 
 Building and deploying my mini-project helped me understand how different technologies can be combined to create a useful AI-powered application.
-
